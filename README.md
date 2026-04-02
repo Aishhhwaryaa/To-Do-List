@@ -1,30 +1,30 @@
-# 📋 To-Do List App
+ To-Do List App
 
 A beautiful and interactive To-Do List application built with vanilla JavaScript. Manage your tasks efficiently with priority levels, reminders, dark mode, and more!
 
-## ✨ Features
+##  Features
 
-- ✅ **Add Tasks** - Create tasks with ease
-- 🎯 **Priority Levels** - Set High, Medium, or Low priority for each task
-- ⏰ **Reminders** - Set time reminders for your tasks
-- 🔍 **Filter Tasks** - Filter by priority level (All, High, Medium, Low)
-- 🌙 **Dark Mode** - Toggle between light and dark themes
-- 🎨 **Beautiful UI** - Animated gradient background with smooth transitions
-- ✏️ **Edit Tasks** - Easily edit existing tasks
-- 🗑️ **Delete Tasks** - Remove tasks individually
-- 🔄 **Drag & Drop** - Reorder tasks by dragging and dropping
-- 📊 **Progress Bar** - Visual representation of task completion
-- 💾 **Local Storage** - Tasks are saved in browser storage
-- ✔️ **Mark Complete** - Check off completed tasks
+-  **Add Tasks** - Create tasks with ease
+-  **Priority Levels** - Set High, Medium, or Low priority for each task
+-  **Reminders** - Set time reminders for your tasks
+-  **Filter Tasks** - Filter by priority level (All, High, Medium, Low)
+-  **Dark Mode** - Toggle between light and dark themes
+-  **Beautiful UI** - Animated gradient background with smooth transitions
+-  **Edit Tasks** - Easily edit existing tasks
+-  **Delete Tasks** - Remove tasks individually
+-  **Drag & Drop** - Reorder tasks by dragging and dropping
+-  **Progress Bar** - Visual representation of task completion
+-  **Local Storage** - Tasks are saved in browser storage
+-  **Mark Complete** - Check off completed tasks
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5** - Markup structure
 - **CSS3** - Styling with animations and gradients
 - **JavaScript (Vanilla)** - Core functionality
 - **Local Storage API** - Data persistence
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - A modern web browser (Chrome, Firefox, Safari, Edge)
@@ -51,7 +51,7 @@ xdg-open index.html
 
 Or simply double-click the `index.html` file!
 
-## 📖 Usage
+##  Usage
 
 1. **Add a Task**: 
    - Enter your task in the input field
@@ -80,7 +80,7 @@ Or simply double-click the `index.html` file!
 8. **Clear All Tasks**: 
    - Click the "Clear All" button to remove all tasks at once
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 To-Do-List/
@@ -89,8 +89,7 @@ To-Do-List/
 ├── script.js       # JavaScript functionality
 └── README.md       # This file
 ```
-
-## 💡 Features in Detail
+##  Features in Detail
 
 ### Priority-Based Color Coding
 Tasks are displayed with color coding based on priority:
@@ -108,7 +107,7 @@ All tasks are automatically saved to the browser's local storage, so your data p
 ### Dark Mode
 Click the "Toggle Dark Mode" button to switch between light and dark themes for comfortable viewing any time of day.
 
-## 🎨 Customization
+## Customization
 
 Feel free to customize:
 - Colors in `style.css`
@@ -116,11 +115,11 @@ Feel free to customize:
 - Priority levels in `script.js`
 - Button text and labels
 
-## 🐛 Known Issues
+##  Known Issues
 
 - Reminders display as browser alerts (consider upgrading for browser notifications)
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - [ ] Browser notifications for reminders
 - [ ] Due dates for tasks
@@ -130,16 +129,16 @@ Feel free to customize:
 - [ ] Task templates
 - [ ] Recurring tasks
 
-## 📝 License
+##  License
 
 This project is open source and free to use.
 
-## 👩‍💻 Author
+##  Author
 
 **Aishwarya V**
 - GitHub: [@Aishhhwaryaa](https://github.com/Aishhhwaryaa)
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Feel free to:
 1. Fork the repository
@@ -147,10 +146,7 @@ Contributions are welcome! Feel free to:
 3. Make your changes
 4. Submit a pull request
 
-## 📧 Contact
+## Contact
 
-If you have any questions or suggestions, feel free to reach out!
-
----
-
+If you have any questions or suggestions, feel free to reach me out.,
 ⭐ If you find this project helpful, please consider giving it a star!

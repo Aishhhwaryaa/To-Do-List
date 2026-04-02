@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button class="dark-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+    <div class="container">
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <select id="priority">
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <input type="time" id="reminder">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <select id="filterTask" onchange="filterTasks()">
+            <option value="all">All</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <ul id="taskList"></ul>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+        <p id="taskCounter"></p>
+
+        <button class="clear-btn" onclick="clearTasks()">Clear All</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
